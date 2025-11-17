@@ -1,0 +1,28 @@
+# Nmap 7.95 scan initiated Sat Nov  8 09:59:29 2025 as: /usr/lib/nmap/nmap --privileged -A --open -Pn -oN nmap_flowise.txt 10.10.37.13
+Nmap scan report for 10.10.37.13
+Host is up (0.31s latency).
+Not shown: 998 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+22/tcp open  ssh     OpenSSH 9.6p1 Ubuntu 3ubuntu13.14 (Ubuntu Linux; protocol 2.0)
+| ssh-hostkey: 
+|   256 3e:72:0e:7f:b1:9f:12:4f:40:53:3b:6f:da:ad:f2:6b (ECDSA)
+|_  256 ae:e9:6e:51:1e:73:d6:75:0b:58:0b:46:e0:91:7a:c8 (ED25519)
+80/tcp open  http    Apache httpd 2.4.58 ((Ubuntu))
+|_http-title: Site doesn't have a title (text/html; charset=iso-8859-1).
+| http-robots.txt: 2 disallowed entries 
+|_/admin.php /SeCR37.txt
+|_http-server-header: Apache/2.4.58 (Ubuntu)
+Device type: general purpose
+Running: Linux 4.X
+OS CPE: cpe:/o:linux:linux_kernel:4.15
+OS details: Linux 4.15
+Network Distance: 2 hops
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT       ADDRESS
+1   395.08 ms 10.9.0.1
+2   394.61 ms 10.10.37.13
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sat Nov  8 10:00:05 2025 -- 1 IP address (1 host up) scanned in 36.33 seconds
